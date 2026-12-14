@@ -60,10 +60,11 @@ nav b{font-family:Archivo;font-weight:900;font-size:18px;margin-right:auto}
 nav b i{font-style:normal;color:var(--gold)}
 nav a{text-decoration:none;font-size:15px;opacity:.9;padding:12px 0}
 nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
-@media(max-width:640px){nav a{display:none}}
+#menu{display:none;background:none;border:0;color:#fff;font:600 15px Inter;padding:10px 4px;min-height:44px;cursor:pointer}
+@media(max-width:640px){nav a{display:none}#menu{display:block}nav.open .wrap{padding-bottom:8px}nav.open a{display:block;flex-basis:100%;padding:12px 0;border-top:1px solid rgba(255,255,255,.15)}}
 #prog{position:absolute;left:0;bottom:0;height:3px;background:var(--gold);width:0}
 </style>
-<nav><div class="wrap"><b>Is it <i>GOTY?</i></b><a href="#story">The story</a><a href="#ch1">Chapters</a><a href="#cases">Case files</a><a href="#players">Critics vs players</a><a href="#jury">Be the jury</a><a href="#method">Method</a></div><div id="prog"></div></nav>
+<nav><div class="wrap"><b>Is it <i>GOTY?</i></b><button id="menu" type="button" aria-expanded="false">Menu</button><a href="#story">The story</a><a href="#ch1">Chapters</a><a href="#cases">Case files</a><a href="#players">Critics vs players</a><a href="#jury">Be the jury</a><a href="#method">Method</a></div><div id="prog"></div></nav>
 
 <style>
 .hero{position:relative;overflow:hidden;background:radial-gradient(120% 80% at 50% 0%,#b01844 0%,#7a0a2a 45%,#3d0515 100%);color:#fff;text-align:center;padding:clamp(36px,6vw,72px) max(5vw,16px) 0}
@@ -190,7 +191,9 @@ nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
 @media(max-width:800px){
   .sx{grid-template-columns:minmax(0,1fr)}
   .fig{order:0;top:56px;height:auto;padding:10px 0;background:var(--bg);z-index:3;border-bottom:1px solid var(--line)}
-  #plot{height:44vh;flex:none}
+  #plot{height:36vh;min-height:230px;flex:none}
+  .fig{padding:6px 0}.lg{gap:4px 12px;font-size:12.5px;margin-bottom:2px}.lg i{width:10px;height:10px;margin-right:4px}
+  .step{padding:16px 18px}.step h3{font-size:18px}
   .steps{padding:10vh 0 30vh;position:relative;z-index:2}
   .step{margin-bottom:70vh}.sep{margin-bottom:70vh}
 }
@@ -253,6 +256,8 @@ nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
 .us{font-family:Archivo;font-weight:900;font-size:16px;color:var(--blue);border:2px solid var(--blue);border-radius:8px;text-align:center;padding:5px 0}
 .us.lo{color:var(--mut);border-color:var(--line)}
 .gh{font-size:13px;color:var(--mut);margin:14px 0 6px;font-weight:600}
+.sl{display:grid;gap:7px}.morebtn{display:none;margin-top:4px;min-height:44px;border:1px solid var(--line);background:var(--panel);color:var(--rt);border-radius:10px;font:600 14px Inter;cursor:pointer}
+@media(max-width:760px){.sl.clip .more{display:none}.morebtn{display:block}}
 @media(max-width:760px){.yr{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band chap" id="ch1">
@@ -339,7 +344,7 @@ nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
 .tbl .no2{color:var(--mut)}
 .tbl tr.all td{background:light-dark(#eef8f0,#13261a)}
 @media(max-width:860px){.pg{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:calc(8em + 14px);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
 </style>
 <section class="band" id="players">
   <div class="hd"><div class="no">Chapter 5 · All three verdicts</div><h2>Critics vs players vs the jury</h2><p class="lead">Each dot is one game: critics' score across, players' score up. Games in the top-right corner pleased everyone. Gold dots won the trophy. Point at any dot to see it, or filter by group.</p></div>
@@ -367,7 +372,7 @@ nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline}
 .yrsel button{min-width:44px;min-height:44px;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;font-size:18px;cursor:pointer}
 .yrsel button:hover,.yrsel button:focus-visible{background:rgba(255,255,255,.12)}
 .yrsel strong{font-family:Archivo;font-weight:900;font-size:34px;color:var(--gold);min-width:3.2ch;text-align:center}
-#jYear{width:100%;accent-color:var(--gold)}
+#jYear{width:100%;accent-color:var(--gold);height:36px}
 .opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:10px}
 .opts button{min-height:56px;text-align:left;padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.06);color:#fff;font:600 15px Inter;cursor:pointer;line-height:1.3}
 .opts button small{display:block;font-weight:400;opacity:.7;margin-top:2px}
@@ -618,9 +623,11 @@ const card=x=>{
   return `<article class="yr" id="y${x.y}"><div>${poster(x.y,true)}<div class="num">${x.y}</div><h3>${esc(x.w.g)}</h3><div class="wl">Winner · Metascore ${x.w.s} · User score ${uf(x.w.u)}</div>
   <div class="vds"><span class="vd ${v1[0]}">${v1[1]}</span><span class="vd ${v2[0]}">${v2[1]}</span></div><p>${esc(NOTES[x.y]||'')}</p></div>
   <div class="rows"><div class="rh"><span>Nominees</span><span>Critics</span><span>Players</span></div>${x.n.map(r=>row(r,r.t==='W'?'w':'')).join('')}
-  ${x.s.length?`<div class="gh">Left off the shortlist</div>${x.s.map(r=>row(r,'s')).join('')}`:''}</div></article>`;
+  ${x.s.length?`<div class="gh">Left off the shortlist</div><div class="sl${x.s.length>5?' clip':''}">${x.s.map((r,i)=>row(r,'s'+(i>=5?' more':''))).join('')}</div>${x.s.length>5?`<button class="morebtn" type="button" aria-expanded="false">Show all ${x.s.length} left-out games</button>`:''}`:''}</div></article>`;
 };
 [['c1',2014,2016],['c2',2017,2020],['c3',2021,2026]].forEach(([id,a,b])=>{document.getElementById(id).innerHTML=Y.filter(x=>x.y>=a&&x.y<=b).map(card).join('')});
+document.addEventListener('click',e=>{const b=e.target.closest('.morebtn');if(!b)return;const l=b.previousElementSibling,open=l.classList.toggle('clip');b.setAttribute('aria-expanded',!open);b.textContent=open?b.dataset.t:'Show fewer';});
+document.querySelectorAll('.morebtn').forEach(b=>b.dataset.t=b.textContent);
 
 // Case files
 const CASES=[
@@ -699,7 +706,7 @@ function draw(){
   years.forEach((y,i)=>{if(!geo.sm||i%2===0)h+=`<text class="tk" x="${geo.xx(y,0)}" y="${H-8}" text-anchor="middle">${geo.sm?"'"+String(y).slice(2):y}</text>`});
   const o={S:0,N:1,W:2};
   D.map((r,i)=>i).sort((a,b)=>o[D[a].t]-o[D[b].t]).forEach(i=>{
-    const r=D[i],cx=geo.xx(r.y,off[r.t]+(SX[i]||0)),R=r.t==='W'?(geo.sm?6:8):r.t==='N'?(geo.sm?4:5):(geo.sm?3.5:4.5);
+    const r=D[i],cx=geo.xx(r.y,off[r.t]+(SX[i]||0)),R=r.t==='W'?(geo.sm?5.5:8):r.t==='N'?(geo.sm?3.5:5):(geo.sm?2.8:4.5);
     h+=r.t==='W'?`<circle data-i="${i}" cx="${cx}" r="${R}" fill="var(--gold)" stroke="var(--bg)" stroke-width="2"/>`
      :r.t==='N'?`<circle data-i="${i}" cx="${cx}" r="${R}" fill="var(--red)" stroke="var(--bg)" stroke-width="1"/>`
      :`<circle data-i="${i}" cx="${cx}" r="${R}" fill="var(--bg)" stroke="var(--mut)" stroke-width="2"/>`;
@@ -731,7 +738,7 @@ function apply(force){
     c.style.opacity=op;c.style.pointerEvents=op?'auto':'none';
     const ring=st.ring&&st.ring(i);
     if(r.t==='W'){c.setAttribute('stroke',ring?'var(--g1)':'var(--bg)');c.setAttribute('stroke-width',ring?4:2)}
-    if(r.t==='S'){const h=(st.hl&&st.hl(i))||(st.pick&&st.pick.includes(r.g));c.setAttribute('stroke',h?'var(--rt)':'var(--mut)');c.setAttribute('stroke-width',h?3:2)}
+    if(r.t==='S'){const h=(st.hl&&st.hl(i))||(st.pick&&st.pick.includes(r.g));c.setAttribute('stroke',h?'var(--rt)':'var(--mut)');c.setAttribute('stroke-width',h?(geo.sm?2.5:3):(geo.sm?1.4:2))}
   }
   document.getElementById('lgN').style.opacity=st.show.N?1:.3;
   document.getElementById('lgS').style.opacity=st.show.S?1:.3;
@@ -741,8 +748,15 @@ function apply(force){
     const left=side?side==='l':x>geo.W*.6,dy=ddy??(k%2?18:-14),tx=left?x-14:x+14;
     a+=`<text class="an ${cls||''}" x="${tx}" y="${yv+dy}" text-anchor="${left?'end':'start'}">${esc(t)}</text>`;
   });
-  svg.querySelector('#anns').innerHTML=a;
+  const g=svg.querySelector('#anns');g.innerHTML=a;declutter(g,geo.W);
 }
+// nudge labels so they stay inside the chart and don't overlap each other
+function declutter(g,W){const placed=[];for(const t of g.querySelectorAll('text')){let b=t.getBBox();
+  if(b.x<2){t.setAttribute('text-anchor','start');t.setAttribute('x',+t.getAttribute('x')+28);b=t.getBBox()}
+  if(b.x+b.width>W-2){t.setAttribute('text-anchor','end');t.setAttribute('x',+t.getAttribute('x')-28);b=t.getBBox()}
+  const hit=q=>placed.some(p=>q.x<p.x+p.width+4&&q.x+q.width+4>p.x&&q.y<p.y+p.height&&q.y+q.height>p.y);
+  const y0=+t.getAttribute('y');for(let k=1;k<9&&hit(b);k++){t.setAttribute('y',y0+(k%2?1:-1)*Math.ceil(k/2)*(b.height+2));b=t.getBBox()}
+  placed.push(b)}}
 const lab={W:'Winner',N:'Nominee',S:'Left out'};
 function showTip(host,e,r){
   const b=host.getBoundingClientRect();
@@ -758,34 +772,37 @@ const ro=new ResizeObserver(draw);ro.observe(plot);draw();
 
 const steps=[...document.querySelectorAll('[data-s]')];
 const setStep=el=>{state=el.dataset.s;steps.forEach(s=>s.classList.toggle('dim',s!==el&&s.classList.contains('step')));apply()};
-const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)setStep(e.target)})},{rootMargin:'-62% 0px -30% 0px'});
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)setStep(e.target)})},{rootMargin:matchMedia('(max-width:800px)').matches?'-72% 0px -16% 0px':'-62% 0px -30% 0px'});
 steps.forEach(s=>io.observe(s));
 steps.forEach((s,i)=>i&&s.classList.contains('step')&&s.classList.add('dim'));
 
 // Scatter: critics vs players
 const sc=document.getElementById('sc'),ss=document.getElementById('ssvg');let filt='all';
 function scatter(){
-  const W=sc.clientWidth-24||600,H=Math.max(320,Math.min(480,W*.75)),m={t:14,r:14,b:44,l:44};
+  const W=sc.clientWidth-24||600,sm=W<520,H=sm?Math.round(W*1.1):Math.max(320,Math.min(480,W*.75)),m={t:sm?40:14,r:14,b:44,l:44};
   ss.setAttribute('viewBox',`0 0 ${W} ${H}`);ss.setAttribute('height',H);
   const x=v=>m.l+(v-80)/19*(W-m.l-m.r),y=v=>m.t+(10-v)/7.5*(H-m.t-m.b);
   let h='';
   [80,85,90,95].forEach(v=>h+=`<line x1="${x(v)}" x2="${x(v)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--line)"/><text class="tk" x="${x(v)}" y="${H-m.b+18}" text-anchor="middle">${v}</text>`);
   [3,4,5,6,7,8,9,10].forEach(v=>h+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text class="tk" x="${m.l-8}" y="${y(v)+4}" text-anchor="end">${v}</text>`);
   h+=`<text class="tk" x="${(W+m.l)/2}" y="${H-6}" text-anchor="middle">Critics (Metascore) →</text><text class="tk" transform="translate(13 ${(H-m.b+m.t)/2}) rotate(-90)" text-anchor="middle">Players (user score) →</text>`;
-  h+=`<text class="ql" x="${W-m.r-6}" y="${m.t+16}" text-anchor="end">Everyone loved it</text><text class="ql" x="${W-m.r-6}" y="${H-m.b-8}" text-anchor="end">Critics yes, players no</text><text class="ql" x="${m.l+8}" y="${m.t+16}">Players yes, critics less so</text>`;
+  h+=`<text class="ql" x="${W-m.r-6}" y="${sm?m.t-6:m.t+16}" text-anchor="end">Everyone loved it</text><text class="ql" x="${W-m.r-6}" y="${H-m.b-8}" text-anchor="end">Critics yes, players no</text><text class="ql" x="${sm?m.l:m.l+8}" y="${sm?m.t-22:m.t+16}">Players yes, critics less so</text>`;
   const o={S:0,N:1,W:2};
   D.map((r,i)=>i).filter(i=>D[i].u!=null).sort((a,b)=>o[D[a].t]-o[D[b].t]).forEach(i=>{
-    const r=D[i],on=filt==='all'||filt===r.t,R=r.t==='W'?7:5;
+    const r=D[i],on=filt==='all'||filt===r.t,R=r.t==='W'?(sm?6:7):(sm?3.5:5);
     const fill=r.t==='W'?'var(--gold)':r.t==='N'?'var(--red)':'var(--bg)',stroke=r.t==='S'?'var(--mut)':'var(--bg)';
     h+=`<circle data-i="${i}" cx="${x(r.s)}" cy="${y(r.u)}" r="${R}" fill="${fill}" stroke="${stroke}" stroke-width="${r.t==='S'?2:1.5}" opacity="${on?.9:.08}"/>`;
     if(r.t==='W'&&on&&(r.u<6.7||r.u>=9.4||r.s<=85))h+=`<text class="tk" x="${x(r.s)+(r.s>94?-10:10)}" y="${y(r.u)+4}" text-anchor="${r.s>94?'end':'start'}" style="fill:var(--ink);font-weight:600">${esc(r.g.split(':')[0])}</text>`;
   });
-  ss.innerHTML=h;
+  ss.innerHTML=`${h}<g id="slab"></g>`;const g=ss.querySelector('#slab');ss.querySelectorAll('text[style]').forEach(t=>g.appendChild(t));declutter(g,W);
 }
 const ro2=new ResizeObserver(scatter);ro2.observe(sc);scatter();
 ss.addEventListener('pointermove',e=>{const c=e.target.closest('circle');const t=tipFor(sc);if(!c||c.getAttribute('opacity')<.5){t.hidden=true;return}showTip(sc,e,D[+c.dataset.i])});
 ss.addEventListener('pointerleave',()=>{tipFor(sc).hidden=true});
 document.querySelectorAll('.fl3 button').forEach(b=>b.addEventListener('click',()=>{filt=b.dataset.f;document.querySelectorAll('.fl3 button').forEach(z=>z.setAttribute('aria-pressed',z===b));scatter()}));
+
+// Mobile menu
+{const n=document.querySelector('nav'),m=document.getElementById('menu');m.addEventListener('click',()=>{const o=n.classList.toggle('open');m.setAttribute('aria-expanded',o);m.textContent=o?'Close':'Menu'});n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');m.setAttribute('aria-expanded',false);m.textContent='Menu'}))}
 
 // Progress bar
 const prog=document.getElementById('prog');
