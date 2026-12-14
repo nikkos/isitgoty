@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+<defs>
+<radialGradient id="radial-pattern-0" gradientUnits="userSpaceOnUse" cx="32" cy="4" fx="32" fy="4" r="70">
+<stop offset="0" stop-color="rgb(77%, 11%, 31%)" stop-opacity="1"/>
+<stop offset="1" stop-color="rgb(31%, 4%, 11%)" stop-opacity="1"/>
+</radialGradient>
+<linearGradient id="linear-pattern-0" gradientUnits="userSpaceOnUse" x1="16" y1="0" x2="48" y2="0">
+<stop offset="0" stop-color="rgb(72%, 52%, 12%)" stop-opacity="1"/>
+<stop offset="0.45" stop-color="rgb(100%, 88%, 54%)" stop-opacity="1"/>
+<stop offset="1" stop-color="rgb(76%, 55%, 13%)" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="linear-pattern-1" gradientUnits="userSpaceOnUse" x1="16" y1="0" x2="48" y2="0">
+<stop offset="0" stop-color="rgb(72%, 52%, 12%)" stop-opacity="1"/>
+<stop offset="0.45" stop-color="rgb(100%, 88%, 54%)" stop-opacity="1"/>
+<stop offset="1" stop-color="rgb(76%, 55%, 13%)" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="linear-pattern-2" gradientUnits="userSpaceOnUse" x1="16" y1="0" x2="48" y2="0">
+<stop offset="0" stop-color="rgb(72%, 52%, 12%)" stop-opacity="1"/>
+<stop offset="0.45" stop-color="rgb(100%, 88%, 54%)" stop-opacity="1"/>
+<stop offset="1" stop-color="rgb(76%, 55%, 13%)" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="linear-pattern-3" gradientUnits="userSpaceOnUse" x1="16" y1="0" x2="48" y2="0">
+<stop offset="0" stop-color="rgb(72%, 52%, 12%)" stop-opacity="1"/>
+<stop offset="0.45" stop-color="rgb(100%, 88%, 54%)" stop-opacity="1"/>
+<stop offset="1" stop-color="rgb(76%, 55%, 13%)" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="linear-pattern-4" gradientUnits="userSpaceOnUse" x1="16" y1="0" x2="48" y2="0">
+<stop offset="0" stop-color="rgb(72%, 52%, 12%)" stop-opacity="1"/>
+<stop offset="0.45" stop-color="rgb(100%, 88%, 54%)" stop-opacity="1"/>
+<stop offset="1" stop-color="rgb(76%, 55%, 13%)" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="linear-pattern-5" gradientUnits="userSpaceOnUse" x1="16" y1="0" x2="48" y2="0">
+<stop offset="0" stop-color="rgb(72%, 52%, 12%)" stop-opacity="1"/>
+<stop offset="0.45" stop-color="rgb(100%, 88%, 54%)" stop-opacity="1"/>
+<stop offset="1" stop-color="rgb(76%, 55%, 13%)" stop-opacity="1"/>
+</linearGradient>
+</defs>
+<path fill-rule="nonzero" fill="url(#radial-pattern-0)" d="M 0 14 C 0 6.269531 6.269531 0 14 0 L 50 0 C 57.730469 0 64 6.269531 64 14 L 64 50 C 64 57.730469 57.730469 64 50 64 L 14 64 C 6.269531 64 0 57.730469 0 50 Z M 0 14 "/>
+<path fill="none" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="url(#linear-pattern-0)" stroke-miterlimit="10" d="M 18 26 C 14.6875 26 12 23.3125 12 20 C 12 16.6875 14.6875 14 18 14 "/>
+<path fill="none" stroke-width="3.6" stroke-linecap="butt" stroke-linejoin="miter" stroke="url(#linear-pattern-1)" stroke-miterlimit="10" d="M 46 14 C 49.3125 14 52 16.6875 52 20 C 52 23.3125 49.3125 26 46 26 "/>
+<path fill-rule="nonzero" fill="url(#linear-pattern-2)" d="M 17 12 L 47 12 C 47 30 41 38 32 39 C 23 38 17 30 17 12 Z M 17 12 "/>
+<path fill-rule="nonzero" fill="url(#linear-pattern-3)" d="M 29 38 L 35 38 L 37 46 L 27 46 Z M 29 38 "/>
+<path fill-rule="nonzero" fill="url(#linear-pattern-4)" d="M 22 46 L 42 46 L 42 50 L 22 50 Z M 22 46 "/>
+<path fill-rule="nonzero" fill="url(#linear-pattern-5)" d="M 18 50 L 46 50 L 46 56 L 18 56 Z M 18 50 "/>
+<path fill-rule="nonzero" fill="rgb(56%, 6%, 20%)" fill-opacity="1" d="M 32 16 L 33.703125 20.652344 L 38.65625 20.835938 L 34.757812 23.894531 L 36.113281 28.664062 L 32 25.898438 L 27.886719 28.664062 L 29.242188 23.894531 L 25.34375 20.835938 L 30.296875 20.652344 Z M 32 16 "/>
+</svg>
