@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "falling-king-0da9",
+  "compatibility_date": "2026-12-13",
+  "assets": {
+    "directory": "./public"
+  }
+}
